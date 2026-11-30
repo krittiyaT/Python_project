@@ -1,8 +1,12 @@
+import sys
+from pathlib import Path
+
+import duckdb
 
 sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = Path(__file__).resolve().parent.parent
-DB_PATH = ROOT / "northwind.duckdb"
+DB_PATH = ROOT / "northwind_dw.duckdb"
 
 
 def main() -> None:
